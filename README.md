@@ -1,18 +1,4 @@
-# A&G Consolidated Graphics Ltd — website
+# A&G — Concept C skeleton
 
-Repo: https://github.com/khaleed-bot/ag-consolidated-website
-
-Temporary host: Railway. Visual refinement comes later.
-
-## Deploy on Railway from this repo
-
-1. Open https://railway.app/new
-2. Deploy from GitHub repo → khaleed-bot/ag-consolidated-website
-3. Railway detects the Dockerfile.
-4. Settings → Networking → Generate domain.
-
-## Local preview
-
-```bash
-python3 -m http.server 8080
-```
+Edit locally, then zip or git push. Event videos go in videos/ one by one.
+Full current build is in the handover zip (includes photos).
