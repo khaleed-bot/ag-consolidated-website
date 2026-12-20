@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+public/IMG_7379.MOV
