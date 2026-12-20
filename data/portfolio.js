@@ -342,6 +342,18 @@ export const projects = [
       "/work/indomie-kubwa-warehouse/green-side.jpg",
     ],
   },
+  {
+    slug: "colgate-keke-branding-karu",
+    title: "Colgate Keke Branding, Karu",
+    brand: "colgate",
+    category: "vehicle-branding",
+    scale: "rollout",
+    summary: "Rear-canopy branding on a fleet of keke (tricycle taxis) in Karu, Nasarawa, carrying Colgate's \"Yanga With Your Smile\" campaign and Maximum Cavity Protection pack through the busiest market roads.",
+    images: [
+      "/work/colgate-keke-branding-karu/keke-2.jpg",
+      "/work/colgate-keke-branding-karu/keke-1.jpg",
+    ],
+  },
 ];
 
 // ---- helpers --------------------------------------------------------------
