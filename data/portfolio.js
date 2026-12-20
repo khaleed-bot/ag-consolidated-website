@@ -368,6 +368,21 @@ export const projects = [
       "/work/indomie-utako-market-gates/gate-wide.jpg",
     ],
   },
+  {
+    slug: "checkers-custard-karu-market",
+    title: "Checkers Custard Market Branding, Karu",
+    brand: "checkers",
+    category: "signage",
+    scale: "rollout",
+    summary: "Checkers Custard's \"Checkers Na My New Comfort!\" campaign across Karu Market: a fully wrapped rooftop water tower visible from every lane, plus the market's entrance gate banner.",
+    images: [
+      "/work/checkers-custard-karu-market/tower-close.jpg",
+      "/work/checkers-custard-karu-market/gate-banner.jpg",
+      "/work/checkers-custard-karu-market/tower-front.jpg",
+      "/work/checkers-custard-karu-market/tower-wide.jpg",
+      "/work/checkers-custard-karu-market/gate-street.jpg",
+    ],
+  },
 ];
 
 // ---- helpers --------------------------------------------------------------
