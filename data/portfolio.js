@@ -354,6 +354,20 @@ export const projects = [
       "/work/colgate-keke-branding-karu/keke-1.jpg",
     ],
   },
+  {
+    slug: "indomie-utako-market-gates",
+    title: "Indomie Market Gate Branding, Utako",
+    brand: "indomie",
+    category: "signage",
+    scale: "rollout",
+    summary: "Indomie's \"Show Some Love to Utako Market\" campaign across the entrance gates of Utako Market, Abuja: large printed gate banners, painted Indomie logo panels and noodle-bowl art on the beams, and \"Show Some Love\" lettering on every pillar.",
+    images: [
+      "/work/indomie-utako-market-gates/gate-close.jpg",
+      "/work/indomie-utako-market-gates/gate-street.jpg",
+      "/work/indomie-utako-market-gates/gate-front.jpg",
+      "/work/indomie-utako-market-gates/gate-wide.jpg",
+    ],
+  },
 ];
 
 // ---- helpers --------------------------------------------------------------
