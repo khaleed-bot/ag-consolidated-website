@@ -39,6 +39,9 @@ export default function Footer() {
             <ul className="mt-6 space-y-3 text-bone/70">
               <li><a className="transition hover:text-lime" href={contact.phoneHref}>{contact.phoneDisplay}</a></li>
               <li><a className="break-all transition hover:text-lime" href={`mailto:${contact.email}`}>{contact.email}</a></li>
+              {contact.instagramUrl ? (
+                <li><a className="transition hover:text-lime" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer">Instagram {contact.instagramHandle}</a></li>
+              ) : null}
             </ul>
           </div>
           <div>

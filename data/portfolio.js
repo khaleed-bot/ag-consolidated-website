@@ -65,32 +65,57 @@ export const scales = [
 // the official file is in hand; the site shows the brand name instead.
 // `logoRatio` is width / height of the file, used to size logos evenly.
 export const brands = [
-  { slug: "indomie", name: "Indomie", parent: "Tolaram", logo: "/clients/indomie.png", logoRatio: 1.52 },
-  { slug: "tolaram", name: "Tolaram Africa", parent: null, logo: "/clients/tolaram.png", logoRatio: 4.77 },
-  { slug: "guinness", name: "Guinness", parent: "Guinness Nigeria", logo: "/clients/guinness.png", logoRatio: 1.19 },
-  { slug: "malta-guinness", name: "Malta Guinness", parent: "Guinness Nigeria", logo: "/clients/malta-guinness.png", logoRatio: 1.12 },
-  { slug: "chi", name: "CHI Limited", parent: null, logo: "/clients/chi.png", logoRatio: 1.12 },
-  { slug: "checkers", name: "Checkers Custard", parent: "Checkers Africa", logo: "/clients/checkers.png", logoRatio: 1.32 },
-  { slug: "kelloggs", name: "Kellogg's", parent: null, logo: "/clients/kelloggs.png", logoRatio: 2.78 },
-  { slug: "lush-hair", name: "LUSH Hair", parent: null, logo: "/clients/lush-hair.png", logoRatio: 1.00 },
-  { slug: "munch-it", name: "Munch It", parent: null, logo: "/clients/munch-it.png", logoRatio: 2.51 },
-  { slug: "mewe", name: "MeWe Electronics", parent: null, logo: "/clients/mewe.png", logoRatio: 4.73 },
-  { slug: "hypo", name: "Hypo", parent: null, logo: "/clients/hypo.png", logoRatio: 1.41 },
-  { slug: "sweet-nutrition", name: "Sweet Nutrition", parent: null, logo: "/clients/sweet-nutrition.png", logoRatio: 2.54 },
-  { slug: "euro-mega-atlantic", name: "Euro Mega Atlantic", parent: null, logo: "/clients/euro-mega-atlantic.png", logoRatio: 3.71 },
-  { slug: "addme", name: "Addme", parent: null, logo: "/clients/addme.png", logoRatio: 4.44 },
-  { slug: "minimie", name: "Minimie", parent: null, logo: "/clients/minimie.png", logoRatio: 2.81 },
-  { slug: "power-oil", name: "Power Oil", parent: null, logo: "/clients/power-oil.png", logoRatio: 1.39 },
-  { slug: "power-pasta", name: "Power Pasta", parent: null, logo: "/clients/power-pasta.png", logoRatio: 1.03 },
-  { slug: "colgate", name: "Colgate", parent: null, logo: "/clients/colgate.png", logoRatio: 2.04 },
-  { slug: "arla-dano", name: "Arla Dano", parent: null, logo: "/clients/arla-dano.png", logoRatio: 1.27 },
-  { slug: "terra", name: "Terra", parent: null, logo: "/clients/terra.png", logoRatio: 1.52 },
-  { slug: "tgi", name: "TGI Group", parent: null, logo: "/clients/tgi.png", logoRatio: 2.27 },
-  { slug: "dufil", name: "Dufil Prima Foods", parent: null, logo: "/clients/dufil.png", logoRatio: 1.81 },
-  { slug: "pure", name: "Pure", parent: null, logo: "/clients/pure.png", logoRatio: 1.56 },
-  { slug: "mr-chef", name: "Mr. Chef Seasoning", parent: null, logo: "/clients/mr-chef.png", logoRatio: 1.50 },
-  { slug: "hero-hunter", name: "Hero Hunter", parent: null, logo: "/clients/hero-hunter.png", logoRatio: 1.00 },
+  { slug: "indomie", name: "Indomie", group: "tolaram", logo: "/clients/indomie.png", logoRatio: 1.52 },
+  { slug: "tolaram", name: "Tolaram Africa", group: "tolaram", company: true, logo: "/clients/tolaram.png", logoRatio: 4.77 },
+  { slug: "guinness", name: "Guinness", group: "tolaram", logo: "/clients/guinness.png", logoRatio: 1.19 },
+  { slug: "malta-guinness", name: "Malta Guinness", group: "tolaram", logo: "/clients/malta-guinness.png", logoRatio: 1.12 },
+  { slug: "chi", name: "CHI Limited", group: "chi", company: true, logo: "/clients/chi.png", logoRatio: 1.12 },
+  { slug: "checkers", name: "Checkers Custard", group: "tolaram", logo: "/clients/checkers.png", logoRatio: 1.32 },
+  { slug: "kelloggs", name: "Kellogg's", group: "tolaram", logo: "/clients/kelloggs.png", logoRatio: 2.78 },
+  { slug: "lush-hair", name: "LUSH Hair", group: "tolaram", logo: "/clients/lush-hair.png", logoRatio: 1.00 },
+  { slug: "munch-it", name: "Munch It", group: "tolaram", logo: "/clients/munch-it.png", logoRatio: 2.51 },
+  { slug: "mewe", name: "MeWe Electronics", group: null, logo: "/clients/mewe.png", logoRatio: 4.73 },
+  { slug: "hypo", name: "Hypo", group: "tolaram", logo: "/clients/hypo.png", logoRatio: 1.41 },
+  { slug: "sweet-nutrition", name: "Sweet Nutrition", group: "sweet-nutrition", company: true, logo: "/clients/sweet-nutrition.png", logoRatio: 2.54 },
+  { slug: "euro-mega-atlantic", name: "Euro Mega Atlantic", group: "euro-mega", company: true, logo: "/clients/euro-mega-atlantic.png", logoRatio: 3.71 },
+  { slug: "addme", name: "Addme", group: "tolaram", logo: "/clients/addme.png", logoRatio: 4.44 },
+  { slug: "minimie", name: "Minimie", group: "tolaram", logo: "/clients/minimie.png", logoRatio: 2.81 },
+  { slug: "power-oil", name: "Power Oil", group: "tolaram", logo: "/clients/power-oil.png", logoRatio: 1.39 },
+  { slug: "power-pasta", name: "Power Pasta", group: "tolaram", logo: "/clients/power-pasta.png", logoRatio: 1.03 },
+  { slug: "colgate", name: "Colgate", group: "tolaram", logo: "/clients/colgate.png", logoRatio: 2.04 },
+  { slug: "arla-dano", name: "Arla Dano", group: "tolaram", logo: "/clients/arla-dano.png", logoRatio: 1.27 },
+  { slug: "terra", name: "Terra", group: "tgi", logo: "/clients/terra.png", logoRatio: 1.52 },
+  { slug: "tgi", name: "TGI Group", group: "tgi", company: true, logo: "/clients/tgi.png", logoRatio: 2.27 },
+  { slug: "dufil", name: "Dufil Prima Foods", group: "tolaram", logo: "/clients/dufil.png", logoRatio: 1.81 },
+  { slug: "pure", name: "Pure", group: "tolaram", logo: "/clients/pure.png", logoRatio: 1.56 },
+  { slug: "mr-chef", name: "Mr. Chef Seasoning", group: "sweet-nutrition", logo: "/clients/mr-chef.png", logoRatio: 1.50 },
+  { slug: "hero-hunter", name: "Hero Hunter", group: "tolaram", logo: "/clients/hero-hunter.png", logoRatio: 1.00 },
+  // Brands without a logo file yet (the wall shows the name until one arrives).
+  { slug: "big-bull", name: "Big Bull Rice", group: "tgi", logo: null },
+  { slug: "hollandia", name: "Hollandia Yoghurt", group: "chi", logo: null },
+  { slug: "chivita-active", name: "Chivita Active", group: "chi", logo: null },
+  { slug: "chivita-100", name: "Chivita 100%", group: "chi", logo: null },
+  { slug: "chi-iced-tea", name: "Chi Iced Tea", group: "chi", logo: null },
+  { slug: "capri-sun", name: "Capri Sun", group: "chi", logo: null },
+  { slug: "mamas-pride", name: "Mama's Pride", group: "sweet-nutrition", logo: null },
+  { slug: "so-klin", name: "So Klin", group: "euro-mega", logo: null },
+  { slug: "supreme-noodles", name: "Supreme Noodles", group: "euro-mega", logo: null },
+  { slug: "top-cafe", name: "Top Café", group: "euro-mega", logo: null },
 ];
+
+// Parent companies, in the order they appear on /clients. `brand` is the
+// company's own entry above (its logo heads the group).
+export const groups = [
+  { slug: "tolaram", name: "Tolaram", brand: "tolaram" },
+  { slug: "chi", name: "CHI Limited", brand: "chi" },
+  { slug: "tgi", name: "TGI Group", brand: "tgi" },
+  { slug: "euro-mega", name: "Euro Mega Atlantic", brand: "euro-mega-atlantic" },
+  { slug: "sweet-nutrition", name: "Sweet Nutrition", brand: "sweet-nutrition" },
+];
+
+// Famous consumer brands for the home page wall (no parent companies, no repeats).
+export const homeBrands = ["indomie", "guinness", "malta-guinness", "terra", "checkers", "kelloggs", "colgate", "power-oil", "addme", "munch-it"];
+
 
 export const projects = [
   {
@@ -383,10 +408,45 @@ export const projects = [
       "/work/checkers-custard-karu-market/gate-street.jpg",
     ],
   },
+  {
+    slug: "guinness-novare-central-fascia",
+    title: "Guinness Nigeria Fascia Sign, Novare Central Abuja",
+    brand: "guinness",
+    category: "signage",
+    scale: "standard",
+    summary: "Illuminated rooftop fascia for Guinness Nigeria, A Tolaram Company, at Novare Central mall, Abuja. A&G built the whole sign: the built-up gold harp and white Guinness lettering on black, plus the red-lit Tolaram panel, glowing at night above the SPAR plaza.",
+    images: [
+      "/work/guinness-novare-central-fascia/sign-day.jpg",
+      "/work/guinness-novare-central-fascia/sign-night.jpg",
+      "/work/guinness-novare-central-fascia/plaza-front.jpg",
+      "/work/guinness-novare-central-fascia/mall-night.jpg",
+      "/work/guinness-novare-central-fascia/mall-day.jpg",
+    ],
+  },
+  {
+    slug: "colgate-plan-aid-academy-jos",
+    title: "Colgate Building Branding, Plan Aid Academy Jos",
+    brand: "colgate",
+    category: "wall-branding",
+    scale: "flagship",
+    location: "Bauchi Road, Jos North, Plateau State",
+    summary: "A four-storey school building on Bauchi Road, Jos, wrapped end to end in Colgate red: painted façades, \"Kariya Mafi Girma Daga Rami\" lettering on every level, and Colgate Maximum Cavity Protection panels along each balcony.",
+    images: [
+      "/work/colgate-plan-aid-academy-jos/building-low-angle.jpg",
+      "/work/colgate-plan-aid-academy-jos/building-corner.jpg",
+      "/work/colgate-plan-aid-academy-jos/corner-close.jpg",
+      "/work/colgate-plan-aid-academy-jos/front-view.jpg",
+    ],
+    videos: [
+      { src: "/work/colgate-plan-aid-academy-jos/corner-pan.mp4", poster: "/work/colgate-plan-aid-academy-jos/corner-pan-poster.jpg", label: "Corner walk-by" },
+      { src: "/work/colgate-plan-aid-academy-jos/front-pan.mp4", poster: "/work/colgate-plan-aid-academy-jos/front-pan-poster.jpg", label: "Front pan" },
+    ],
+  },
 ];
 
 // ---- helpers --------------------------------------------------------------
 export const getCategory = (slug) => categories.find((c) => c.slug === slug);
+export const brandsIn = (group) => brands.filter((b) => b.group === group);
 export const getBrand = (slug) => brands.find((b) => b.slug === slug);
 export const getScale = (slug) => scales.find((s) => s.slug === slug);
 export const getProject = (slug) => projects.find((p) => p.slug === slug);

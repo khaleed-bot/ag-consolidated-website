@@ -1,5 +1,6 @@
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { business, contact } from "../../data/contact";
+import InstagramIcon from "../ui/InstagramIcon";
 import JsonLd from "../ui/JsonLd";
 import Reveal from "../ui/Reveal";
 
@@ -19,6 +20,7 @@ const localBusiness = {
   },
   areaServed: "Nigeria",
   hasMap: contact.mapsHref,
+  sameAs: [contact.googleProfileUrl, contact.instagramUrl].filter(Boolean),
 };
 
 export default function Location() {
@@ -40,14 +42,19 @@ export default function Location() {
             <a className="flex items-center gap-4 break-all transition hover:text-forest" href={`mailto:${contact.email}`}>
               <Mail className="h-5 w-5 shrink-0 text-lime-olive" strokeWidth={1.5} aria-hidden="true" /> {contact.email}
             </a>
+            {contact.instagramUrl ? (
+              <a className="flex items-center gap-4 transition hover:text-forest" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+                <InstagramIcon className="h-5 w-5 shrink-0 text-lime-olive" /> {contact.instagramHandle}
+              </a>
+            ) : null}
           </address>
           <a href={contact.mapsHref} target="_blank" rel="noopener noreferrer" className="group mt-10 inline-flex items-center gap-3 rounded-full bg-forest px-7 py-4 text-sm font-semibold text-bone transition hover:bg-lime hover:text-forest-deep">
             Get directions <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" aria-hidden="true" />
           </a>
         </Reveal>
         <iframe
-          title="Map showing Noble Plaza, Area 10, Garki, Abuja"
-          src={`https://www.google.com/maps?q=${encodeURIComponent("Noble Plaza Area 10 Garki Abuja")}&output=embed`}
+          title="Map showing A&G Consolidated Graphics, Noble Plaza, Area 10, Garki, Abuja"
+          src={`https://www.google.com/maps?q=${encodeURIComponent(contact.mapsEmbedQuery ?? "Noble Plaza Area 10 Garki Abuja")}&output=embed`}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           allowFullScreen

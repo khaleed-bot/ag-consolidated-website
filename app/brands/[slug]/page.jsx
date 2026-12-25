@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { brands, getBrand, projectsFor } from "../../../data/portfolio";
+import { brands, groups, getBrand, projectsFor } from "../../../data/portfolio";
 import PageHero from "../../../components/ui/PageHero";
 import ProjectCard from "../../../components/work/ProjectCard";
 
@@ -19,12 +19,13 @@ export default async function BrandPage({ params }) {
   const b = getBrand(slug);
   if (!b) notFound();
   const list = projectsFor(b.slug);
+  const parent = b.company ? null : groups.find((g) => g.slug === b.group)?.name;
   return (
     <>
       <PageHero
         kicker={<Link href="/clients" className="hover:text-bone">Clients</Link>}
         title={b.name}
-        intro={`${list.length} project${list.length === 1 ? "" : "s"} we have designed, produced and installed for ${b.name}${b.parent ? ` (${b.parent})` : ""}.`}
+        intro={`${list.length} project${list.length === 1 ? "" : "s"} we have designed, produced and installed for ${b.name}${parent ? ` (${parent})` : ""}.`}
       >
         {b.logo ? (
           // eslint-disable-next-line @next/next/no-img-element

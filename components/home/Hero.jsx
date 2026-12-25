@@ -2,6 +2,7 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Marquee from "../ui/Marquee";
 import { hero } from "../../data/site";
 import HeroVideo from "./HeroVideo";
+import HeroSlideshow from "./HeroSlideshow";
 
 const strip = ["Vehicle Branding", "Signage & Fabrication", "Event Production", "Large Format Print", "Retail Rollouts", "Corporate Souvenirs"];
 
@@ -10,6 +11,8 @@ export default function Hero() {
     <section id="home" className="grain relative flex min-h-[100svh] flex-col overflow-hidden bg-forest-deep text-bone">
       {hero.video ? (
         <HeroVideo src={hero.video} poster={hero.poster ?? undefined} />
+      ) : hero.slides?.length ? (
+        <HeroSlideshow slides={hero.slides} interval={hero.interval} />
       ) : hero.poster ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={hero.poster} alt={hero.posterAlt ?? ""} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[65%_center]" />

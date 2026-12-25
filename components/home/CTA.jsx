@@ -2,6 +2,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { contact } from "../../data/contact";
 import QuoteForm from "./QuoteForm";
 import CompanyProfileButton from "../ui/CompanyProfileButton";
+import InstagramIcon from "../ui/InstagramIcon";
 import Reveal from "../ui/Reveal";
 import SectionKicker from "../ui/SectionKicker";
 
@@ -28,6 +29,11 @@ export default function CTA({ index = "07" }) {
             <a className="flex items-start gap-4 transition hover:text-lime" href={contact.mapsHref} target="_blank" rel="noopener noreferrer">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-lime" strokeWidth={1.5} /> {contact.addressLines.join(", ")}
             </a>
+            {contact.instagramUrl ? (
+              <a className="flex items-center gap-4 transition hover:text-lime" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+                <InstagramIcon className="h-5 w-5 shrink-0 text-lime" /> {contact.instagramHandle}
+              </a>
+            ) : null}
           </div>
           <CompanyProfileButton className="mt-10" />
         </Reveal>

@@ -5,6 +5,7 @@ import { getBrand, getCategory, getProject, getScale, projects, projectsFor, pro
 import Cover from "../../../components/work/Cover";
 import Gallery from "../../../components/work/Gallery";
 import ProjectCard from "../../../components/work/ProjectCard";
+import VideoReel from "../../../components/work/VideoReel";
 import RequestSimilar from "../../../components/work/RequestSimilar";
 import Reveal from "../../../components/ui/Reveal";
 
@@ -77,8 +78,11 @@ export default async function ProjectPage({ params }) {
         </div>
 
         <div className="mx-auto mt-20 max-w-[1440px] px-5 sm:px-10">
-          {p.images.length ? (
-            <Gallery images={p.images} title={p.title} />
+          {p.images.length || p.videos?.length ? (
+            <>
+              {p.images.length ? <Gallery images={p.images} title={p.title} /> : null}
+              <VideoReel videos={p.videos} title={p.title} />
+            </>
           ) : (
             <div className="border border-dashed border-ink/20 p-10 text-center">
               <p className="label text-lime-olive">Gallery</p>

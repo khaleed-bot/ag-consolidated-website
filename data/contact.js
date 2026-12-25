@@ -5,7 +5,13 @@ export const contact = {
   whatsappNumber: "2347037484248",
   email: "agconsolidatedgraphics@gmail.com",
   addressLines: ["Suite 10, Noble Plaza", "Area 10, Garki, Abuja"],
-  mapsHref: "https://www.google.com/maps/search/?api=1&query=Noble+Plaza+Area+10+Garki+Abuja",
+  // Google Business Profile (approved 25 Dec 2026). Used for "Get directions" links.
+  instagramUrl: "https://www.instagram.com/agconsolidated",
+  instagramHandle: "@agconsolidated",
+  googleProfileUrl: "https://share.google/mZSiLJPpATuFeM4js",
+  mapsHref: "https://share.google/mZSiLJPpATuFeM4js",
+  // What the embedded map searches for, so it lands on the business pin.
+  mapsEmbedQuery: "A&G Consolidated Graphics Ltd, Noble Plaza, Area 10, Garki, Abuja",
 };
 
 export const whatsappLink = (text) =>
