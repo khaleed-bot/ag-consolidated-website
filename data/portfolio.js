@@ -3,9 +3,8 @@
 //
 // To add a project: copy one block in `projects`, give it a unique `slug`,
 // pick a `category` and `brand` from the lists below, and list its photos in
-// `images` (files go in /public/projects/<slug>/). Leave `images` empty until
-// the professionally edited photos are ready: the site shows a clean
-// "photography in progress" panel instead.
+// `images` (files go in /public/work/<slug>/). Leave `images` empty until the
+// professionally edited photos are ready: the job stays hidden until then.
 // ---------------------------------------------------------------------------
 
 export const categories = [
@@ -25,7 +24,7 @@ export const categories = [
   },
   {
     slug: "wall-branding",
-    title: "Wall Branding",
+    title: "Wall & Building Branding",
     short: "Painted walls, murals and building wraps.",
     blurb:
       "Hand-painted walls, murals and full building wraps that turn a neighbourhood landmark into a brand landmark.",
@@ -39,10 +38,17 @@ export const categories = [
   },
   {
     slug: "interiors-retail",
-    title: "Interiors & Retail",
-    short: "Showrooms, offices and in-store.",
+    title: "Interiors & Showrooms",
+    short: "Showrooms, offices and retail counters.",
     blurb:
-      "Showrooms, receptions, supermarket and in-store branding that make the space itself say the brand's name.",
+      "Showrooms, receptions, offices and retail counters branded so the space itself says the brand's name.",
+  },
+  {
+    slug: "supermarket-branding",
+    title: "Supermarket Branding",
+    short: "Shelves, gondolas, beams and in-store displays.",
+    blurb:
+      "Branded shelves, gondola ends, ceiling beams and in-store displays that win the brand the best spot in the aisle.",
   },
   {
     slug: "print-souvenirs",
@@ -117,7 +123,10 @@ export const groups = [
 export const homeBrands = ["indomie", "guinness", "malta-guinness", "terra", "checkers", "kelloggs", "colgate", "power-oil", "addme", "munch-it"];
 
 
-export const projects = [
+// Every job, including ones still waiting for photos. The site only shows jobs
+// with at least one photo or video (see `projects` under the helpers), so a job
+// appears by itself as soon as its photos are listed here.
+const allProjects = [
   {
     slug: "munch-it-basketball-court",
     title: "Munch It Basketball Court",
@@ -223,6 +232,17 @@ export const projects = [
     images: [],
   },
   {
+    slug: "hypo-world-toilet-day-banner",
+    title: "Hypo World Toilet Day Roll-Up Banner",
+    brand: "hypo",
+    category: "print-souvenirs",
+    scale: "standard",
+    summary: "Full-colour roll-up banner for Hypo Toilet Cleaner's World Toilet Day campaign, \"Clean Toilet for all\", with the bottle and 65ml sachet, printed and fitted to a retractable aluminium stand.",
+    images: [
+      "/work/hypo-world-toilet-day-banner/roll-up-banner.jpg",
+    ],
+  },
+  {
     slug: "hypo-walls",
     title: "Hypo Wall Branding",
     brand: "hypo",
@@ -241,6 +261,20 @@ export const projects = [
     images: [],
   },
   {
+    slug: "mewe-electronics-display-shelves-abuja",
+    title: "MeWe Electronics Display Shelf Branding, Abuja",
+    brand: "mewe",
+    category: "interiors-retail",
+    scale: "standard",
+    location: "Abuja",
+    summary: "Branded display shelving for MeWe Electronics inside an electronics store in Abuja, April 2025: white shelves with a bold yellow MeWe header and a matching strip along the shelf edge, so the brand stands out on a busy shop floor.",
+    images: [
+      "/work/mewe-electronics-display-shelves-abuja/shelf-front.jpg",
+      "/work/mewe-electronics-display-shelves-abuja/shelf-angle.jpg",
+      "/work/mewe-electronics-display-shelves-abuja/shelf-close.jpg",
+    ],
+  },
+  {
     slug: "chivita-retail-counter",
     title: "Chivita Retail Counter",
     brand: "chi",
@@ -255,6 +289,7 @@ export const projects = [
     brand: "addme",
     category: "events-activations",
     scale: "flagship",
+    featured: true,
     summary: "A complete event branding system for the 2026 Addme Culinary Summit at the Abuja Arts & Crafts Village: display environments, awards, stage, print collateral and on-ground moments.",
     images: [
       "/work/addme-culinary-summit/addme-booth.jpg",
@@ -270,6 +305,7 @@ export const projects = [
     brand: "malta-guinness",
     category: "wall-branding",
     scale: "flagship",
+    featured: true,
     summary: "Full exterior repaint and brand dressing of Eddinho's Abuja warehouse for Malta Guinness: brand colours, logo walls, campaign graphics, hand-painted signage and the branded perimeter fence.",
     images: [
       "/work/malta-guinness-eddinho-depot/depot-front.jpg",
@@ -295,12 +331,57 @@ export const projects = [
     slug: "colgate-in-store-shelf-branding",
     title: "Colgate In-Store Shelf Branding",
     brand: "colgate",
-    category: "interiors-retail",
+    category: "supermarket-branding",
     scale: "standard",
     summary: "Branded oral-care gondola for Colgate's \"Yanga With Your Smile\" campaign: backlit header lightboxes, branded shelf strips and a full-width kick plate, built to make the range stand out in-store.",
     images: [
       "/work/colgate-in-store-shelf-branding/shelf-wide.jpg",
       "/work/colgate-in-store-shelf-branding/shelf-colgate.jpg",
+    ],
+  },
+  {
+    slug: "kelloggs-reach-your-great-keke",
+    title: "Kellogg's \"Reach Your Great\" Keke Branding",
+    brand: "kelloggs",
+    category: "vehicle-branding",
+    scale: "standard",
+    summary: "Rear-canopy stickers on kekes (tricycle taxis) for Kellogg's \"Reach Your Great, one breakfast at a time\" campaign, March 2025: full-colour print with the cereal range along the bottom, set at eye level for the traffic behind.",
+    images: [
+      "/work/kelloggs-reach-your-great-keke/keke-row.jpg",
+      "/work/kelloggs-reach-your-great-keke/keke-yellow.jpg",
+      "/work/kelloggs-reach-your-great-keke/keke-rear.jpg",
+      "/work/kelloggs-reach-your-great-keke/sticker-close.jpg",
+    ],
+  },
+  {
+    slug: "power-oil-lite-car-branding",
+    title: "Power Oil Lite Car Rear-Window Branding",
+    brand: "power-oil",
+    category: "vehicle-branding",
+    scale: "standard",
+    summary: "Rear-window branding for Power Oil Lite on cars, March 2025: the full window covered in Power Oil green and red, with the logo, the bottles and the health benefits facing the traffic behind.",
+    images: [
+      "/work/power-oil-lite-car-branding/two-cars.jpg",
+      "/work/power-oil-lite-car-branding/white-car.jpg",
+      "/work/power-oil-lite-car-branding/white-car-window.jpg",
+      "/work/power-oil-lite-car-branding/parked-cars.jpg",
+      "/work/power-oil-lite-car-branding/mazda-window.jpg",
+      "/work/power-oil-lite-car-branding/mazda-rear.jpg",
+    ],
+  },
+  {
+    slug: "checkers-custard-wall-jos",
+    title: "Checkers Custard Wall Branding, Jos",
+    brand: "checkers",
+    category: "wall-branding",
+    scale: "standard",
+    location: "Jos",
+    summary: "A long roadside wall in Jos turned Checkers blue, March 2025: the Checkers Custard logo, \"I love Checkers Custard, do you?\", steaming custard bowls and the product jars, repeated along the full length so the message reads from both directions of the road.",
+    images: [
+      "/work/checkers-custard-wall-jos/wall-corner.jpg",
+      "/work/checkers-custard-wall-jos/wall-front.jpg",
+      "/work/checkers-custard-wall-jos/wall-street.jpg",
+      "/work/checkers-custard-wall-jos/wall-close.jpg",
     ],
   },
   {
@@ -330,6 +411,32 @@ export const projects = [
     ],
   },
   {
+    slug: "hero-hunter-promo-keke-branding",
+    title: "Hero Hunter \"Tankful, Pocketful\" Promo Keke Branding",
+    brand: "hero-hunter",
+    category: "vehicle-branding",
+    scale: "standard",
+    summary: "Rear-canopy branding on keke (tricycle taxis) for Hero Hunter's \"Tankful, Pocketful\" promo in December 2024, carrying the N15,000 cashback offer, the free call line and the 18-month warranty badge through busy market roads.",
+    images: [
+      "/work/hero-hunter-promo-keke-branding/promo-keke-market.jpg",
+      "/work/hero-hunter-promo-keke-branding/promo-print-close.jpg",
+      "/work/hero-hunter-promo-keke-branding/promo-keke-angle.jpg",
+      "/work/hero-hunter-promo-keke-branding/promo-keke-straight.jpg",
+    ],
+  },
+  {
+    slug: "hero-hunter-kano-rooftop-signs",
+    title: "Hero Hunter Rooftop Signs, Kano",
+    brand: "hero-hunter",
+    category: "signage",
+    scale: "standard",
+    location: "Kano",
+    summary: "Two long rooftop signs wrapping the corner of a two-storey shopping building in Kano, February 2025: the Hunter 125cc along one side and the Hunter 100cc ES with electric start along the other, with motorcycle graphics, the 18-month warranty badge and the genuine spare parts seal.",
+    images: [
+      "/work/hero-hunter-kano-rooftop-signs/corner-wide.jpg",
+    ],
+  },
+  {
     slug: "hero-hunter-jos-wall-banners",
     title: "Hero Hunter Wall Banners, Jos",
     brand: "hero-hunter",
@@ -355,11 +462,96 @@ export const projects = [
     ],
   },
   {
+    slug: "terra-seasoning-cube-walls",
+    title: "Terra Seasoning Cube Wall Branding",
+    brand: "terra",
+    category: "wall-branding",
+    scale: "standard",
+    summary: "Hand-painted Terra Seasoning Cube walls in Terra red, with the Terra logo, \"Great Taste of Life\" line, painted Beef and Chicken cube packs, Super Saver Pack posters and the \"Unwrap Joy. Unleash Taste\" slogan.",
+    images: [
+      "/work/terra-seasoning-cube-walls/beef-wall.jpg",
+      "/work/terra-seasoning-cube-walls/chicken-wall.jpg",
+    ],
+  },
+  {
+    slug: "so-klin-building-kaduna",
+    title: "So Klin Building Branding, Kaduna",
+    brand: "so-klin",
+    category: "wall-branding",
+    scale: "flagship",
+    location: "Kaduna",
+    summary: "A two-storey market building in Kaduna wrapped in So Klin blue on every visible side: giant So Klin lettering, \"Every Grain Works For You\" in bold, the heart of detergent in cupped hands, New & Improved pack panels, and a long branded banner along the balcony.",
+    images: [
+      "/work/so-klin-building-kaduna/building-corner.jpg",
+      "/work/so-klin-building-kaduna/building-side.jpg",
+      "/work/so-klin-building-kaduna/side-wall-straight.jpg",
+      "/work/so-klin-building-kaduna/building-front.jpg",
+      "/work/so-klin-building-kaduna/side-wall-market.jpg",
+    ],
+  },
+  {
+    slug: "so-klin-building-gombe",
+    title: "So Klin Building Branding, Gombe",
+    brand: "so-klin",
+    category: "wall-branding",
+    scale: "standard",
+    location: "Gombe",
+    summary: "A two-storey corner shop building in Gombe branded for So Klin, March 2025: deep blue walls, giant So Klin pack panels wrapped around the curved corners, bold yellow lettering, \"2X Cleaning Power\" graphics, and branded banners along the roofline and above the shop doors.",
+    images: [
+      "/work/so-klin-building-gombe/building-corner.jpg",
+    ],
+  },
+  {
+    slug: "kelloggs-painted-walls-abuja",
+    title: "Kellogg's Painted Wall Branding, Abuja",
+    brand: "kelloggs",
+    category: "wall-branding",
+    scale: "standard",
+    location: "Abuja",
+    summary: "Hand-painted Kellogg's wall branding on neighbourhood shops in Abuja, March 2025: solid Kellogg's red with the white Kellogg's script, the Coco Pops splash and bold Corn Flakes lettering, painted side by side or on single walls to suit each shop.",
+    images: [
+      "/work/kelloggs-painted-walls-abuja/coco-pops-corn-flakes.jpg",
+      "/work/kelloggs-painted-walls-abuja/double-wall.jpg",
+      "/work/kelloggs-painted-walls-abuja/long-wall.jpg",
+      "/work/kelloggs-painted-walls-abuja/corn-flakes.jpg",
+      "/work/kelloggs-painted-walls-abuja/corner-shop.jpg",
+    ],
+  },
+  {
+    slug: "chivita-supermarket-sahad-stores",
+    title: "Chivita Supermarket Branding, Sahad Stores Abuja",
+    brand: "chi",
+    category: "supermarket-branding",
+    scale: "standard",
+    location: "Sahad Stores, Abuja",
+    summary: "In-store branding for CHI Limited's juice range at Sahad Stores in Abuja: printed beam and pillar wraps for Chivita Active, Chi Exotic, Chivita 100% and Chivita Ice Tea across the drinks aisle, a CHI Limited 40th anniversary wall showing the full product range, plus a Chivita shelf unit with an \"Everyone has a Chivita\" header, shelf-edge strips and a fruit-splash base panel.",
+    images: [
+      "/work/chivita-supermarket-sahad-stores/ceiling-beams.jpg",
+      "/work/chivita-supermarket-sahad-stores/anniversary-wall.jpg",
+      "/work/chivita-supermarket-sahad-stores/chivita-shelf.jpg",
+    ],
+  },
+  {
+    slug: "colgate-yanga-gondola",
+    title: "Colgate \"Yanga With Your Smile\" Gondola Display, Sahad Stores Abuja",
+    brand: "colgate",
+    category: "supermarket-branding",
+    scale: "standard",
+    location: "Sahad Stores, Abuja",
+    summary: "Gondola end at Sahad Stores, Abuja, for Colgate's \"Yanga With Your Smile\" campaign: tall printed side wings with the #1 oral care brand claim and smiling-child artwork, Colgate shelf strips, a red \"For Zero Cavities and Fresh Breath\" base panel and a branded header.",
+    images: [
+      "/work/colgate-yanga-gondola/yanga-front.jpg",
+      "/work/colgate-yanga-gondola/yanga-gondola.jpg",
+      "/work/colgate-yanga-gondola/yanga-close.jpg",
+    ],
+  },
+  {
     slug: "indomie-kubwa-warehouse",
     title: "Indomie Warehouse Branding, Kubwa",
     brand: "indomie",
     category: "wall-branding",
     scale: "flagship",
+    featured: true,
     summary: "Full exterior branding of a two-storey Indomie distribution warehouse in Kubwa, Abuja: the front repainted in Indomie red with hand-painted family and noodle-bowl murals, giant packs and \"Show Some Love\" lettering, and the side wall in green for the Onion Chicken Flavor launch.",
     images: [
       "/work/indomie-kubwa-warehouse/front.jpg",
@@ -375,8 +567,22 @@ export const projects = [
     scale: "rollout",
     summary: "Rear-canopy branding on a fleet of keke (tricycle taxis) in Karu, Nasarawa, carrying Colgate's \"Yanga With Your Smile\" campaign and Maximum Cavity Protection pack through the busiest market roads.",
     images: [
+      "/work/colgate-keke-branding-karu/keke-market.jpg",
+      "/work/colgate-keke-branding-karu/keke-fleet.jpg",
+      "/work/colgate-keke-branding-karu/keke-close.jpg",
       "/work/colgate-keke-branding-karu/keke-2.jpg",
-      "/work/colgate-keke-branding-karu/keke-1.jpg",
+    ],
+  },
+  {
+    slug: "indomie-onion-chicken-building-gombe",
+    title: "Indomie Onion Chicken Building Branding, Gombe",
+    brand: "indomie",
+    category: "wall-branding",
+    scale: "standard",
+    location: "Gombe",
+    summary: "A three-storey building in Gombe turned Indomie green for the Onion Chicken Flavour, March 2025: Indomie logos, noodle bowls, Onion Chicken packs and lettering repeated across both street-facing sides, easy to spot from well down the road.",
+    images: [
+      "/work/indomie-onion-chicken-building-gombe/building-wide.jpg",
     ],
   },
   {
@@ -414,6 +620,7 @@ export const projects = [
     brand: "guinness",
     category: "signage",
     scale: "standard",
+    featured: true,
     summary: "Illuminated rooftop fascia for Guinness Nigeria, A Tolaram Company, at Novare Central mall, Abuja. A&G built the whole sign: the built-up gold harp and white Guinness lettering on black, plus the red-lit Tolaram panel, glowing at night above the SPAR plaza.",
     images: [
       "/work/guinness-novare-central-fascia/sign-day.jpg",
@@ -445,6 +652,7 @@ export const projects = [
 ];
 
 // ---- helpers --------------------------------------------------------------
+export const projects = allProjects.filter((p) => p.images.length || p.videos?.length);
 export const getCategory = (slug) => categories.find((c) => c.slug === slug);
 export const brandsIn = (group) => brands.filter((b) => b.group === group);
 export const getBrand = (slug) => brands.find((b) => b.slug === slug);

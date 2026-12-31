@@ -7,6 +7,8 @@ const sans = Inter_Tight({ subsets: ["latin"], variable: "--font-sans", display:
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
 
 export const metadata = {
+  metadataBase: new URL("https://agconsolidatedgraphics.com.ng"),
+  alternates: { canonical: "./" },
   title: "A&G Branding | Print, Brand & Experience — Abuja, Nigeria",
   description:
     "A&G Consolidated Graphics designs, produces and installs vehicle branding, signage, event builds, large-format print and corporate souvenirs for leading brands across Nigeria.",
