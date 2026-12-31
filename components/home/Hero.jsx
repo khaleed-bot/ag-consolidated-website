@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Marquee from "../ui/Marquee";
+import WordReveal from "../ui/WordReveal";
 import { hero } from "../../data/site";
 import HeroVideo from "./HeroVideo";
 import HeroSlideshow from "./HeroSlideshow";
@@ -27,9 +28,9 @@ export default function Hero() {
           Print · Brand · Experience — Abuja, Nigeria
         </p>
         <h1 className="display max-w-[14ch] text-[clamp(3rem,9vw,9.5rem)]">
-          We don&apos;t just make things. We make an <span className="accent text-lime">impact.</span>
+          <WordReveal text="We don't just make things. We make an" accent="impact." />
         </h1>
-        <div className="mt-12 grid gap-10 border-t border-bone/15 pt-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mt-12 grid animate-rise gap-10 border-t border-bone/15 pt-8 [animation-delay:0.7s] lg:grid-cols-[1fr_auto] lg:items-end">
           <p className="max-w-xl text-lg leading-relaxed text-bone/72">
             Transforming brands, creating impressions. A&amp;G designs, produces and installs the signage, fleets,
             events and print that put Nigeria&apos;s leading brands in front of people.

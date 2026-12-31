@@ -1,10 +1,11 @@
 import Link from "next/link";
+import Reveal from "../ui/Reveal";
 import { projects } from "../../data/portfolio";
 
 export default function LogoWall({ brands, linkToBrand = true }) {
   return (
     <ul className="grid grid-cols-2 border-l border-t border-ink/12 sm:grid-cols-3 lg:grid-cols-5">
-      {[...brands].sort((a, b) => (b.logo ? 1 : 0) - (a.logo ? 1 : 0)).map((b) => {
+      {[...brands].sort((a, b) => (b.logo ? 1 : 0) - (a.logo ? 1 : 0)).map((b, i) => {
         const count = projects.filter((p) => p.brand === b.slug).length;
         const inner = (
           <>
@@ -19,9 +20,9 @@ export default function LogoWall({ brands, linkToBrand = true }) {
         );
         const cls = "group relative flex h-36 items-center justify-center border-b border-r border-ink/12 bg-white px-6 transition-colors hover:bg-bone";
         return (
-          <li key={b.slug}>
+          <Reveal as="li" key={b.slug} y={0} delay={(i % 5) * 0.05}>
             {linkToBrand && count ? <Link href={`/brands/${b.slug}`} className={cls}>{inner}</Link> : <div className={cls}>{inner}</div>}
-          </li>
+          </Reveal>
         );
       })}
     </ul>

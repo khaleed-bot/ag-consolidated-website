@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Reveal from "../ui/Reveal";
 import ProjectCard from "./ProjectCard";
 
 function Chip({ active, onClick, children }) {
@@ -60,7 +61,11 @@ export default function WorkBrowser({ projects, categories, brands, scales, lock
       <p className="label mt-8 text-ink/45" aria-live="polite">{shown.length} project{shown.length === 1 ? "" : "s"}</p>
       {shown.length ? (
         <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {shown.map((p) => <ProjectCard key={p.slug} project={p} />)}
+          {shown.map((p, i) => (
+            <Reveal key={p.slug} delay={(i % 3) * 0.08}>
+              <ProjectCard project={p} />
+            </Reveal>
+          ))}
         </div>
       ) : (
         <p className="mt-10 text-lg text-ink/55">No projects match those filters yet.</p>

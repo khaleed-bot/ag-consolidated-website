@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getBrand, homeBrands } from "../../data/portfolio";
-import LogoWall from "../work/LogoWall";
+import LogoStrip from "../work/LogoStrip";
 import Reveal from "../ui/Reveal";
 import SectionKicker from "../ui/SectionKicker";
 
@@ -22,8 +22,10 @@ export default function ClientLogos() {
             </Link>
           </Reveal>
         </div>
-        <LogoWall brands={homeBrands.map(getBrand).filter(Boolean)} />
       </div>
+      <Reveal y={0}>
+        <LogoStrip brands={homeBrands.map(getBrand).filter(Boolean)} />
+      </Reveal>
     </section>
   );
 }

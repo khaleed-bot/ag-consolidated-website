@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Reveal from "../ui/Reveal";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
 export default function Gallery({ images, title }) {
@@ -27,10 +28,12 @@ export default function Gallery({ images, title }) {
     <>
       <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
         {images.map((src, i) => (
-          <button key={src} type="button" onClick={() => setOpen(i)} className="mb-4 block w-full overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-lime">
+          <Reveal key={src} className="mb-4 break-inside-avoid">
+          <button type="button" onClick={() => setOpen(i)} className="block w-full overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-lime">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={src} alt={`${title} — photo ${i + 1}`} loading="lazy" className="w-full transition duration-700 hover:scale-[1.03]" />
           </button>
+          </Reveal>
         ))}
       </div>
       {open !== null ? (

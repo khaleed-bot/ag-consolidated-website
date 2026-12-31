@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getBrand, getCategory, getScale } from "../../data/portfolio";
 import Cover from "./Cover";
+import Reveal from "../ui/Reveal";
 import RequestSimilar from "./RequestSimilar";
 
 export default function ProjectCard({ project, tall = false }) {
@@ -11,9 +12,11 @@ export default function ProjectCard({ project, tall = false }) {
   return (
     <div>
       <Link href={`/projects/${project.slug}`} className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-lime">
-        <div className={`relative overflow-hidden ${tall ? "aspect-[4/5] md:aspect-auto md:h-[34rem]" : "aspect-[4/3]"}`}>
-          <div className="absolute inset-0 transition duration-[1.2s] ease-out group-hover:scale-105">
-            <Cover project={project} />
+        <div className={`relative overflow-hidden bg-forest ${tall ? "aspect-[4/5] md:aspect-auto md:h-[34rem]" : "aspect-[4/3]"}`}>
+          <div className="absolute inset-0 transition duration-[1.2s] ease-out group-hover:scale-105 group-active:scale-105">
+            <Reveal y={0} scale={1.1} className="h-full w-full">
+              <Cover project={project} />
+            </Reveal>
           </div>
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/5 to-transparent" />
           {scale ? (
