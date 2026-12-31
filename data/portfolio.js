@@ -71,31 +71,31 @@ export const scales = [
 // the official file is in hand; the site shows the brand name instead.
 // `logoRatio` is width / height of the file, used to size logos evenly.
 export const brands = [
-  { slug: "indomie", name: "Indomie", group: "tolaram", logo: "/clients/indomie.png", logoRatio: 1.52 },
-  { slug: "tolaram", name: "Tolaram Africa", group: "tolaram", company: true, logo: "/clients/tolaram.png", logoRatio: 4.77 },
-  { slug: "guinness", name: "Guinness", group: "tolaram", logo: "/clients/guinness.png", logoRatio: 1.19 },
-  { slug: "malta-guinness", name: "Malta Guinness", group: "tolaram", logo: "/clients/malta-guinness.png", logoRatio: 1.12 },
+  { slug: "indomie", name: "Indomie", group: "dufil", logo: "/clients/indomie.png", logoRatio: 1.52 },
+  { slug: "guinness", name: "Guinness", group: "guinness-nigeria", logo: "/clients/guinness.png", logoRatio: 1.19 },
+  { slug: "malta-guinness", name: "Malta Guinness", group: "guinness-nigeria", logo: "/clients/malta-guinness.png", logoRatio: 1.12 },
   { slug: "chi", name: "CHI Limited", group: "chi", company: true, logo: "/clients/chi.png", logoRatio: 1.12 },
-  { slug: "checkers", name: "Checkers Custard", group: "tolaram", logo: "/clients/checkers.png", logoRatio: 1.32 },
-  { slug: "kelloggs", name: "Kellogg's", group: "tolaram", logo: "/clients/kelloggs.png", logoRatio: 2.78 },
-  { slug: "lush-hair", name: "LUSH Hair", group: "tolaram", logo: "/clients/lush-hair.png", logoRatio: 1.00 },
-  { slug: "munch-it", name: "Munch It", group: "tolaram", logo: "/clients/munch-it.png", logoRatio: 2.51 },
+  { slug: "checkers", name: "Checkers Custard", group: null, logo: "/clients/checkers.png", logoRatio: 1.32 },
+  { slug: "kelloggs", name: "Kellogg's", group: "kelloggs", logo: "/clients/kelloggs.png", logoRatio: 2.78 },
+  { slug: "lush-hair", name: "LUSH Hair", group: null, logo: "/clients/lush-hair.png", logoRatio: 1.00 },
+  { slug: "munch-it", name: "Munch It", group: "kelloggs", logo: "/clients/munch-it.png", logoRatio: 2.51 },
   { slug: "mewe", name: "MeWe Electronics", group: null, logo: "/clients/mewe.png", logoRatio: 4.73 },
-  { slug: "hypo", name: "Hypo", group: "tolaram", logo: "/clients/hypo.png", logoRatio: 1.41 },
+  { slug: "hypo", name: "Hypo", group: "home-care", logo: "/clients/hypo.png", logoRatio: 1.41 },
   { slug: "sweet-nutrition", name: "Sweet Nutrition", group: "sweet-nutrition", company: true, logo: "/clients/sweet-nutrition.png", logoRatio: 2.54 },
   { slug: "euro-mega-atlantic", name: "Euro Mega Atlantic", group: "euro-mega", company: true, logo: "/clients/euro-mega-atlantic.png", logoRatio: 3.71 },
-  { slug: "addme", name: "Addme", group: "tolaram", logo: "/clients/addme.png", logoRatio: 4.44 },
-  { slug: "minimie", name: "Minimie", group: "tolaram", logo: "/clients/minimie.png", logoRatio: 2.81 },
-  { slug: "power-oil", name: "Power Oil", group: "tolaram", logo: "/clients/power-oil.png", logoRatio: 1.39 },
-  { slug: "power-pasta", name: "Power Pasta", group: "tolaram", logo: "/clients/power-pasta.png", logoRatio: 1.03 },
-  { slug: "colgate", name: "Colgate", group: "tolaram", logo: "/clients/colgate.png", logoRatio: 2.04 },
-  { slug: "arla-dano", name: "Arla Dano", group: "tolaram", logo: "/clients/arla-dano.png", logoRatio: 1.27 },
+  { slug: "addme", name: "Addme", group: null, logo: "/clients/addme.png", logoRatio: 4.44 },
+  { slug: "minimie", name: "Minimie", group: "dufil", logo: "/clients/minimie.png", logoRatio: 2.81 },
+  { slug: "power-oil", name: "Power Oil", group: "dufil", logo: "/clients/power-oil.png", logoRatio: 1.39 },
+  { slug: "power-pasta", name: "Power Pasta", group: "dufil", logo: "/clients/power-pasta.png", logoRatio: 1.03 },
+  { slug: "colgate", name: "Colgate", group: "home-care", logo: "/clients/colgate.png", logoRatio: 2.04 },
+  // Off the site until there is a Dano job to show. To bring it back, remove the "//":
+  // { slug: "arla-dano", name: "Arla Dano", group: null, logo: "/clients/arla-dano.png", logoRatio: 1.27 },
   { slug: "terra", name: "Terra", group: "tgi", logo: "/clients/terra.png", logoRatio: 1.52 },
   { slug: "tgi", name: "TGI Group", group: "tgi", company: true, logo: "/clients/tgi.png", logoRatio: 2.27 },
-  { slug: "dufil", name: "Dufil Prima Foods", group: "tolaram", logo: "/clients/dufil.png", logoRatio: 1.81 },
-  { slug: "pure", name: "Pure", group: "tolaram", logo: "/clients/pure.png", logoRatio: 1.56 },
+  { slug: "dufil", name: "Dufil Prima Foods", group: "dufil", company: true, logo: "/clients/dufil.png", logoRatio: 1.81 },
+  { slug: "pure", name: "Pure", group: "dufil", logo: "/clients/pure.png", logoRatio: 1.56 },
   { slug: "mr-chef", name: "Mr. Chef Seasoning", group: "sweet-nutrition", logo: "/clients/mr-chef.png", logoRatio: 1.50 },
-  { slug: "hero-hunter", name: "Hero Hunter", group: "tolaram", logo: "/clients/hero-hunter.png", logoRatio: 1.00 },
+  { slug: "hero-hunter", name: "Hero Hunter", group: null, logo: "/clients/hero-hunter.png", logoRatio: 1.00 },
   // Brands without a logo file yet (the wall shows the name until one arrives).
   { slug: "big-bull", name: "Big Bull Rice", group: "tgi", logo: null },
   { slug: "hollandia", name: "Hollandia Yoghurt", group: "chi", logo: null },
@@ -105,14 +105,17 @@ export const brands = [
   { slug: "capri-sun", name: "Capri Sun", group: "chi", logo: null },
   { slug: "mamas-pride", name: "Mama's Pride", group: "sweet-nutrition", logo: null },
   { slug: "so-klin", name: "So Klin", group: "euro-mega", logo: null },
-  { slug: "supreme-noodles", name: "Supreme Noodles", group: "euro-mega", logo: null },
   { slug: "top-cafe", name: "Top Café", group: "euro-mega", logo: null },
 ];
 
-// Parent companies, in the order they appear on /clients. `brand` is the
+// Companies and categories, in the order they appear on /clients. `brand` is the
 // company's own entry above (its logo heads the group).
+// Leave `brand` out to show the name as text.
 export const groups = [
-  { slug: "tolaram", name: "Tolaram", brand: "tolaram" },
+  { slug: "dufil", name: "Dufil Prima Foods", brand: "dufil" },
+  { slug: "guinness-nigeria", name: "Guinness Nigeria" },
+  { slug: "home-care", name: "Home & Personal Care" },
+  { slug: "kelloggs", name: "Kellogg's" },
   { slug: "chi", name: "CHI Limited", brand: "chi" },
   { slug: "tgi", name: "TGI Group", brand: "tgi" },
   { slug: "euro-mega", name: "Euro Mega Atlantic", brand: "euro-mega-atlantic" },

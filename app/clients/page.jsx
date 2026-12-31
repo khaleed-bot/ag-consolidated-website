@@ -5,7 +5,7 @@ import LogoWall from "../../components/work/LogoWall";
 
 export const metadata = {
   title: "Clients | A&G Branding",
-  description: "The brands A&G Branding has designed, produced and installed for across Nigeria, grouped by parent company.",
+  description: "The brands A&G Branding has designed, produced and installed for across Nigeria, grouped by company and category.",
 };
 
 function GroupHeader({ group }) {
@@ -34,7 +34,7 @@ export default function ClientsPage() {
   const others = brands.filter((b) => !b.group && !b.company);
   return (
     <>
-      <PageHero kicker="Clients" title="Brands that" accent="trust us." intro="From Nigeria's biggest FMCG groups to growing local names, grouped by parent company. Select a brand to see the work we have done for it." />
+      <PageHero kicker="Clients" title="Brands that" accent="trust us." intro="From Nigeria's biggest FMCG groups to growing local names, grouped by company and category. Select a brand to see the work we have done for it." />
       <section className="bg-bone py-20 sm:py-24">
         <div className="mx-auto max-w-[1440px] space-y-20 px-5 sm:px-10">
           {groups.map((g) => {

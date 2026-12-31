@@ -25,7 +25,7 @@ export default async function BrandPage({ params }) {
       <PageHero
         kicker={<Link href="/clients" className="hover:text-bone">Clients</Link>}
         title={b.name}
-        intro={`${list.length} project${list.length === 1 ? "" : "s"} we have designed, produced and installed for ${b.name}${parent ? ` (${parent})` : ""}.`}
+        intro={`${list.length} project${list.length === 1 ? "" : "s"} we have designed, produced and installed for ${b.name}${parent && parent !== b.name ? ` (${parent})` : ""}.`}
       >
         {b.logo ? (
           // eslint-disable-next-line @next/next/no-img-element

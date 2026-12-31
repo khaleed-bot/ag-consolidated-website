@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1440px] px-5 sm:px-10">
         <div className="grid gap-14 border-b border-bone/10 pb-16 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <Logo className="h-auto w-56 brightness-0 invert" />
+            <Logo src="/logo/full-logo-white.png" width={1200} height={325} className="h-auto w-64" />
             <p className="mt-6 max-w-sm text-bone/55">Transforming brands, creating impressions. Print, signage, environments and experiential branding from Abuja.</p>
             <a
               className="group mt-8 inline-flex items-center gap-3 rounded-full border border-bone/25 px-6 py-3 text-sm font-semibold transition hover:border-lime hover:bg-lime hover:text-forest-deep"

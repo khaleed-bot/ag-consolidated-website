@@ -23,9 +23,9 @@ export default function WhyChooseUs() {
         <div className="flex flex-col justify-center">
           <Reveal>
             <SectionKicker index="06">About</SectionKicker>
-            <p className="display mt-8 text-[clamp(1.6rem,2.6vw,2.4rem)] text-ink">
+            <p className="display mt-8 text-[1.375rem] !leading-[1.4] !tracking-[-0.01em] [text-wrap:pretty] text-ink sm:text-[clamp(1.6rem,2.6vw,2.4rem)] sm:!leading-[1.25] sm:!tracking-[-0.02em]">
               Brands choose A&amp;G when the work has to look premium, survive real-world conditions, and arrive on time.
-              <span className="text-ink/45"> Strategy, craft and field execution sit in the same room.</span>
+              {" "}Strategy, craft and field execution sit in the same room.
             </p>
           </Reveal>
           <div className="mt-14 grid gap-x-10 sm:grid-cols-2">

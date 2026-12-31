@@ -10,7 +10,9 @@ import { generalQuoteLink } from "../../data/contact";
 import { navItems } from "../../data/navigation";
 import ServicesMenu from "./ServicesMenu";
 
-const HORIZONTAL_LOGO = "/logo/horizontal-logo.png";
+// Tagline left out here: it is unreadable at header size. The footer shows the full logo.
+const HEADER_LOGO = "/logo/header-logo.png";
+const HEADER_LOGO_WHITE = "/logo/header-logo-white.png";
 
 export default function Navbar() {
   const [hasScrolled, setHasScrolled] = useState(false);
@@ -53,19 +55,22 @@ export default function Navbar() {
         <a
           href="/"
           aria-label="A&G Branding home"
-          className="relative flex h-12 w-[160px] items-center md:h-14 md:w-[210px] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime focus-visible:ring-offset-4 focus-visible:ring-offset-transparent"
+          className="relative flex h-[52px] w-[190px] items-center md:h-[60px] md:w-[222px] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime focus-visible:ring-offset-4 focus-visible:ring-offset-transparent"
           onClick={() => setActiveHref("")}
         >
           <Logo
-            src={HORIZONTAL_LOGO}
+            src={HEADER_LOGO_WHITE}
             alt="A&G Branding"
-            inverted
+            width={840}
+            height={227}
             priority
             className={`absolute inset-0 h-full w-full object-left transition-opacity duration-300 ${hasScrolled ? "pointer-events-none opacity-0" : "opacity-100"}`}
           />
           <Logo
-            src={HORIZONTAL_LOGO}
+            src={HEADER_LOGO}
             alt=""
+            width={840}
+            height={227}
             priority
             className={`absolute inset-0 h-full w-full object-left transition-opacity duration-300 ${hasScrolled ? "opacity-100" : "pointer-events-none opacity-0"}`}
           />
