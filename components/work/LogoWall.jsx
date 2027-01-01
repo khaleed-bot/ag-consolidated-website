@@ -6,7 +6,7 @@ export default function LogoWall({ brands, linkToBrand = true }) {
   return (
     <ul className="grid grid-cols-2 border-l border-t border-ink/12 sm:grid-cols-3 lg:grid-cols-5">
       {[...brands].sort((a, b) => (b.logo ? 1 : 0) - (a.logo ? 1 : 0)).map((b, i) => {
-        const count = projects.filter((p) => p.brand === b.slug).length;
+        const count = projects.filter((p) => p.brand === b.slug || p.alsoBrands?.includes(b.slug)).length;
         const inner = (
           <>
             {b.logo ? (

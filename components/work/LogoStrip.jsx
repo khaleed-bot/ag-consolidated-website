@@ -25,7 +25,7 @@ function Row({ brands, copy = false }) {
         const cls = "group flex h-32 w-40 items-center justify-center px-4 sm:w-52";
         return (
           <li key={b.slug}>
-            {projects.some((p) => p.brand === b.slug) ? (
+            {projects.some((p) => p.brand === b.slug || p.alsoBrands?.includes(b.slug)) ? (
               <Link href={`/brands/${b.slug}`} tabIndex={copy ? -1 : undefined} className={cls}>{inner}</Link>
             ) : (
               <div className={cls}>{inner}</div>

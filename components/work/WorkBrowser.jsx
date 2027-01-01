@@ -24,10 +24,10 @@ export default function WorkBrowser({ projects, categories, brands, scales, lock
   const [brand, setBrand] = useState("all");
   const [scale, setScale] = useState("all");
 
-  const usedBrands = useMemo(() => brands.filter((b) => projects.some((p) => p.brand === b.slug)), [brands, projects]);
+  const usedBrands = useMemo(() => brands.filter((b) => projects.some((p) => p.brand === b.slug || p.alsoBrands?.includes(b.slug))), [brands, projects]);
 
   const shown = projects.filter(
-    (p) => (category === "all" || p.category === category) && (brand === "all" || p.brand === brand) && (scale === "all" || p.scale === scale),
+    (p) => (category === "all" || p.category === category) && (brand === "all" || p.brand === brand || p.alsoBrands?.includes(brand)) && (scale === "all" || p.scale === scale),
   );
 
   return (

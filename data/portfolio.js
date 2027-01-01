@@ -147,15 +147,18 @@ const allProjects = [
   },
   {
     slug: "lush-hair-market-activation",
-    title: "LUSH Hair Market Activation",
+    title: "LUSH Hair Pop-Up Salon Activation",
     brand: "lush-hair",
     category: "events-activations",
-    scale: "rollout",
+    scale: "flagship",
     featured: true,
-    summary: "Branded arches, tents, banners and photo moments built for customer interaction at market activations.",
+    summary: "A full \"Be Confident, Be Beautiful\" pop-up salon for LUSH Hair, set up in a mall car park in December 2024: a branded entrance arch, raised pink stage, printed booths and barrier panels, roll-up banners, product display shelves, a salon chair and a pink Christmas tree hung with LUSH Hair packs.",
     images: [
+      "/work/lush-hair-market-activation/popup-front.jpg",
+      "/work/lush-hair-market-activation/popup-angle.jpg",
+      "/work/lush-hair-market-activation/popup-inside.jpg",
+      "/work/lush-hair-market-activation/popup-panels.jpg",
       "/work/lush-hair-market-activation/activation-wide.jpg",
-      "/work/lush-hair-market-activation/activation-arch.jpg",
     ],
   },
   {
@@ -164,9 +167,8 @@ const allProjects = [
     brand: "mewe",
     category: "interiors-retail",
     scale: "flagship",
-    featured: true,
     summary: "Illuminated fascia, feature walls and reception joinery that turn a showroom into the brand.",
-    images: [],
+    images: ["/work/mewe-showroom/showroom.jpg"],
   },
   {
     slug: "checkers-custard-fleet",
@@ -174,9 +176,8 @@ const allProjects = [
     brand: "checkers",
     category: "vehicle-branding",
     scale: "rollout",
-    featured: true,
     summary: "Full van wraps that keep the brand moving through the city.",
-    images: [],
+    images: ["/work/checkers-custard-fleet/van.jpg"],
   },
   {
     slug: "indomie-event-backdrops",
@@ -184,9 +185,8 @@ const allProjects = [
     brand: "indomie",
     category: "events-activations",
     scale: "rollout",
-    featured: true,
     summary: "Large-format event backdrops and on-ground branding for Indomie activations.",
-    images: [],
+    images: ["/work/indomie-event-backdrops/backdrop.jpg"],
   },
   {
     slug: "lush-hair-building-wrap",
@@ -209,12 +209,59 @@ const allProjects = [
   },
   {
     slug: "kelloggs-truck",
-    title: "Kellogg's Truck Branding",
+    title: "Kellogg's Sampling Truck Branding",
     brand: "kelloggs",
     category: "vehicle-branding",
     scale: "standard",
-    summary: "Full-side truck livery for Kellogg's distribution.",
-    images: [],
+    summary: "A JMC truck turned into a Kellogg's sampling and sales van: full wrap on every side with Coco Pops and Corn Flakes artwork, \"Breakfast Time is Kellogg's Time\", \"Grrreat Taste!\" and \"Buy Today!\" panels, and a branded open-side counter and rear stage.",
+    images: [
+      "/work/kelloggs-truck/side-open.jpg",
+      "/work/kelloggs-truck/rear-corner.jpg",
+      "/work/kelloggs-truck/rear-stage.jpg",
+      "/work/kelloggs-truck/front.jpg",
+    ],
+  },
+  {
+    slug: "indomie-garki-market-security-post",
+    title: "Indomie Security Post Branding, Garki Market",
+    brand: "indomie",
+    category: "wall-branding",
+    scale: "standard",
+    location: "Garki Market, Abuja",
+    summary: "Security post branding at Garki Market, Abuja, for Indomie's \"Show Some Love\" campaign in January 2025: printed panels in Indomie red framed around the doors and windows, with the Indomie logo, \"Show Some Love\" lettering, noodle bowls and Chicken Flavour packs.",
+    images: [
+      "/work/indomie-garki-market-security-post/gatehouse-corner.jpg",
+      "/work/indomie-garki-market-security-post/gatehouse-front.jpg",
+      "/work/indomie-garki-market-security-post/gatehouse-window.jpg",
+    ],
+  },
+  {
+    slug: "checkers-custard-bus-branding-abuja",
+    title: "Checkers Custard Bus Branding, Abuja",
+    brand: "checkers",
+    category: "vehicle-branding",
+    scale: "standard",
+    location: "Abuja",
+    summary: "Checkers Custard branding on an Abuja Urban Mass Transport Company bus, February 2025: bright blue panels along both sides with the Checkers Custard logo, the product jars and \"The Taste That Brings Us Together\", plus a full rear wrap that faces the traffic behind.",
+    images: [
+      "/work/checkers-custard-bus-branding-abuja/on-the-road.jpg",
+      "/work/checkers-custard-bus-branding-abuja/side-doors.jpg",
+      "/work/checkers-custard-bus-branding-abuja/rear.jpg",
+      "/work/checkers-custard-bus-branding-abuja/panel-close.jpg",
+    ],
+  },
+  {
+    slug: "lush-hair-keke-branding",
+    title: "LUSH Hair Keke Branding",
+    brand: "lush-hair",
+    category: "vehicle-branding",
+    scale: "standard",
+    summary: "Tricycle (keke) branding for LUSH Hair: full-colour wraps over the rear and side canopy with the braided-hair models, LUSH Hair logo, phone number and @LushHairNigeria handles, so every ride carries the campaign through town.",
+    images: [
+      "/work/lush-hair-keke-branding/keke-full.jpg",
+      "/work/lush-hair-keke-branding/rear-panel.jpg",
+      "/work/lush-hair-keke-branding/rear-side.jpg",
+    ],
   },
   {
     slug: "lush-hair-van",
@@ -223,7 +270,7 @@ const allProjects = [
     category: "vehicle-branding",
     scale: "standard",
     summary: "A full van wrap carrying the LUSH Hair campaign.",
-    images: [],
+    images: ["/work/lush-hair-van/van.jpg"],
   },
   {
     slug: "checkers-wall",
@@ -232,7 +279,7 @@ const allProjects = [
     category: "wall-branding",
     scale: "standard",
     summary: "Painted wall branding for Checkers Custard.",
-    images: [],
+    images: ["/work/checkers-wall/wall.jpg"],
   },
   {
     slug: "hypo-world-toilet-day-banner",
@@ -252,7 +299,7 @@ const allProjects = [
     category: "wall-branding",
     scale: "rollout",
     summary: "Painted outdoor walls for Hypo toilet cleaner.",
-    images: [],
+    images: ["/work/hypo-walls/wall.jpg"],
   },
   {
     slug: "mewe-signage",
@@ -261,7 +308,7 @@ const allProjects = [
     category: "signage",
     scale: "standard",
     summary: "Illuminated fascia lettering for MeWe Electronics.",
-    images: [],
+    images: ["/work/mewe-signage/sign.jpg"],
   },
   {
     slug: "mewe-electronics-display-shelves-abuja",
@@ -284,7 +331,7 @@ const allProjects = [
     category: "interiors-retail",
     scale: "standard",
     summary: "In-store counter and wall branding for Chivita.",
-    images: [],
+    images: ["/work/chivita-retail-counter/counter.jpg"],
   },
   {
     slug: "addme-culinary-summit",
@@ -393,10 +440,12 @@ const allProjects = [
     brand: "checkers",
     category: "signage",
     scale: "standard",
-    summary: "Rooftop billboards for Checkers ChocoTee 3-in-1 and Checkers Custard (\"Enjoy the Rich & Creamy Custard\"), placed high above a busy open market so the brand stays in view of every shopper.",
+    summary: "Rooftop billboards for Checkers ChocoTee 3-in-1 and Checkers Custard (\"Enjoy the Rich & Creamy Custard\"), placed high above a busy open market so the brand stays in view of every shopper. The same corner site carried \"The Rich Custard\" across both faces in 2024, and Checkers renewed it with the current artwork in 2026. The first two photos show the 2026 billboards; the last two show 2024.",
     images: [
       "/work/checkers-market-billboards/chocotee.jpg",
       "/work/checkers-market-billboards/custard.jpg",
+      "/work/checkers-market-billboards/custard-2024-corner.jpg",
+      "/work/checkers-market-billboards/custard-2024-front.jpg",
     ],
   },
   {
@@ -411,6 +460,35 @@ const allProjects = [
       "/work/indomie-campus-nasarawa-polytechnic/mural-cooking.jpg",
       "/work/indomie-campus-nasarawa-polytechnic/mural-study.jpg",
       "/work/indomie-campus-nasarawa-polytechnic/shelter-roadside.jpg",
+    ],
+  },
+  {
+    slug: "chi-shoppe-gwarinpa",
+    title: "Chi Shoppe Branding, Gwarinpa Abuja",
+    brand: "chi",
+    category: "supermarket-branding",
+    scale: "standard",
+    location: "Chi Shoppe, Gwarinpa, Abuja",
+    summary: "Shopfront and in-store branding at the Chi Shoppe in Gwarinpa, Abuja. Outside: the raised-letter Chi Shoppe fascia sign, four Chi pillars in pink, yellow, green and blue, and Chivita 100%, Chivita Active and Hollandia Yoghurt panels at the base. Inside: a \"Thank You For Shopping With Us\" Chi Shoppe lightbox at the till, framed Chivita 100%, Chivita Active and product-range panels along the wall, and floor-to-ceiling pillar wraps for Chivita Active, Chi Exotic and Capri-Sun.",
+    images: [
+      "/work/chi-shoppe-gwarinpa/shop-front.jpg",
+      "/work/chi-shoppe-gwarinpa/drinks-aisle.jpg",
+      "/work/chi-shoppe-gwarinpa/exotic-pillar.jpg",
+      "/work/chi-shoppe-gwarinpa/thank-you-lightbox.jpg",
+    ],
+  },
+  {
+    slug: "hero-hunter-faiz-building",
+    title: "Hero Hunter Dealer Building Branding, Faiz Transport and Logistics",
+    brand: "hero-hunter",
+    category: "wall-branding",
+    scale: "standard",
+    summary: "Full building branding for a Hero motorcycle dealer, Faiz Transport and Logistics: the front and side wall in Hero red with Hero Hunter lettering, motorcycle graphics, \"Save Fuel, Save Money\" lines, genuine spare parts and 18-month warranty badges, and a rooftop billboard carrying the dealer's name.",
+    images: [
+      "/work/hero-hunter-faiz-building/building-wide.jpg",
+      "/work/hero-hunter-faiz-building/front-straight.jpg",
+      "/work/hero-hunter-faiz-building/front-billboard.jpg",
+      "/work/hero-hunter-faiz-building/corner-graphics.jpg",
     ],
   },
   {
@@ -449,6 +527,22 @@ const allProjects = [
     images: [
       "/work/hero-hunter-jos-wall-banners/red-banner.jpg",
       "/work/hero-hunter-jos-wall-banners/black-banner.jpg",
+    ],
+  },
+  {
+    slug: "tgi-distri-truck-branding",
+    title: "TGI Distri Delivery Truck Branding",
+    brand: "terra",
+    alsoBrands: ["big-bull"],
+    category: "vehicle-branding",
+    scale: "rollout",
+    location: "Abuja and Northern Nigeria",
+    summary: "Delivery truck branding for TGI Distri, with trucks branded in Abuja and across Northern Nigeria. The Abuja truck shown here, from May 2025, carries three TGI Group products: Terra seasoning cubes with \"Unwrap Joy. Unleash Taste\" on one side, Golden Terra oil with \"Pour Pure Love\" on the other, Big Bull Gold rice across the rear doors, and TGI Distri on the bonnet and above the cab.",
+    images: [
+      "/work/tgi-distri-truck-branding/red-side.jpg",
+      "/work/tgi-distri-truck-branding/yellow-side.jpg",
+      "/work/tgi-distri-truck-branding/rear-corner.jpg",
+      "/work/tgi-distri-truck-branding/terra-side.jpg",
     ],
   },
   {
@@ -603,6 +697,22 @@ const allProjects = [
     ],
   },
   {
+    slug: "checkers-custard-welcome-to-utako",
+    title: "Checkers Custard \"Welcome to Utako\" Signs",
+    brand: "checkers",
+    category: "signage",
+    scale: "rollout",
+    location: "Utako, Abuja",
+    summary: "Five overhead \"Welcome to Utako\" signs for Checkers Custard in Utako, Abuja, May 2025: full-colour printed panels on tall blue posts, set above the market umbrellas and the roadside so the brand greets everyone arriving.",
+    images: [
+      "/work/checkers-custard-welcome-to-utako/market-wide.jpg",
+      "/work/checkers-custard-welcome-to-utako/gate-wide.jpg",
+      "/work/checkers-custard-welcome-to-utako/market-sign.jpg",
+      "/work/checkers-custard-welcome-to-utako/gate-sign.jpg",
+      "/work/checkers-custard-welcome-to-utako/roadside-sign.jpg",
+    ],
+  },
+  {
     slug: "checkers-custard-karu-market",
     title: "Checkers Custard Market Branding, Karu",
     brand: "checkers",
@@ -662,6 +772,6 @@ export const getBrand = (slug) => brands.find((b) => b.slug === slug);
 export const getScale = (slug) => scales.find((s) => s.slug === slug);
 export const getProject = (slug) => projects.find((p) => p.slug === slug);
 export const projectsIn = (category) => projects.filter((p) => p.category === category);
-export const projectsFor = (brand) => projects.filter((p) => p.brand === brand);
+export const projectsFor = (brand) => projects.filter((p) => p.brand === brand || p.alsoBrands?.includes(brand));
 export const featuredProjects = () => projects.filter((p) => p.featured);
 export const coverOf = (project) => project.cover ?? project.images[0] ?? null;
